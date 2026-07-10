@@ -1,8 +1,8 @@
 interface:
   display_name: "Adaptive Helm｜适应性头盔"
   short_description: "Split tasks, approve budgets, and route models"
-  icon_small: "./assets/adaptive-helm-icon.svg"
-  icon_large: "./assets/adaptive-helm-banner.svg"
+  icon_small: "./assets/adaptive-helm-lol-original.png"
+  icon_large: "./assets/adaptive-helm-lol-original.png"
   default_prompt: "Use $adaptive-helm-orchestrator to split this request, propose model and reasoning budgets, wait for my approval, then execute the approved steps."
 
 policy:
