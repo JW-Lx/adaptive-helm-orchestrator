@@ -1,2 +1,43 @@
-# adaptive-helm-orchestrator
-A cost-aware Codex skill that decomposes tasks, proposes model budgets, waits for approval, and routes each step to the right model.
+# Adaptive Helm｜适应性头盔
+
+![Adaptive Helm concept banner](assets/adaptive-helm-banner.svg)
+
+> 面对不同类型的任务伤害，自适应分配恰到好处的推理护甲。
+
+`adaptive-helm-orchestrator` 会先拆分复杂命令，为每一步拟定模型、推理强度、上下文和质量门槛；只有在用户确认执行清单后，才按依赖关系创建独立任务并汇总结果。
+
+## 工作流
+
+```text
+拆分任务 → 评估投入 → 拟定模型 → 用户确认 → 隔离执行 → 质量验收 → 条件升级
+```
+
+核心目标：在满足最低质量要求的前提下，最小化预期总成本。
+
+## 调用示例
+
+```text
+$adaptive-helm-orchestrator 请把“检索文献确定候选靶标、执行关联分析、制作森林图”拆分成步骤，先给我执行清单和模型建议，不要直接执行。
+```
+
+确认时可以回复：
+
+```text
+确认执行清单 AH-20260710-01，按拟定模型执行，允许能力不足时最多升级一次。
+```
+
+## 三档适应性路由
+
+| 逻辑档位 | 当前常见映射 | 适合任务 |
+|---|---|---|
+| 高能力 | Sol | 证据综合、复杂推理、高风险判断 |
+| 平衡 | Terra | 方法选择、常规分析、多文件工作 |
+| 经济 | Luna | 固定输入的转换、导出和机械绘图 |
+
+具体模型会在每次规划时根据当前宿主实际可用列表解析，不依赖永久硬编码。
+
+## 设计意象
+
+头盔中央的三枚能量节点代表高能力、平衡和经济三种资源档位。护甲不是永远堆到最高，而是先识别任务类型，再吸收恰到好处的计算投入。
+
+本项目使用原创视觉设计，以“适应性头盔”作为任务路由隐喻；不包含或复刻 Riot Games 或《英雄联盟》的官方装备原画，也不隶属于或获得其认可。
