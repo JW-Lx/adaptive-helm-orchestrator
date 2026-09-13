@@ -1,4 +1,4 @@
-# Adaptive Helm｜适应性头盔
+# Adaptive Helm｜适应性头盔（纪念意义类型SKILL，仅分享想法和纪念Chatgpt重要的更新时刻）
 
 <p align="center">
   <img src="assets/adaptive-helm-lol-original.png" width="160" alt="League of Legends Adaptive Helm item icon" />
